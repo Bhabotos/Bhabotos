@@ -1,6 +1,6 @@
 # Hi, I'm Bhabotos Kumar 👋
 
-### AI Automation Engineer | AI Agents | Network Automation | DevOps
+### Cloud DevOps Engineer | Kubernetes | AWS | Terraform | CI/CD | GitOps | Linux Automation
 
 I build AI-powered automation systems, intelligent agents, and network operations tools that solve real-world business and engineering problems.
 
