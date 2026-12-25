@@ -1,65 +1,71 @@
 # Hi, I'm Bhabotos Kumar 👋
 
-### Cloud DevOps Engineer | Kubernetes | AWS | Terraform | CI/CD | GitOps | Linux Automation
+### Cloud DevOps Engineer | Kubernetes | AWS | Terraform | CI/CD | GitOps
 
-I build AI-powered automation systems, intelligent agents, and network operations tools that solve real-world business and engineering problems.
+I am a Network and Infrastructure Engineer with 8 years of professional experience in telecom infrastructure, Linux administration, IP/MPLS networking, and production network operations.
 
-With 7+ years of experience in telecom and network engineering, I combine infrastructure expertise with Python, workflow automation, LLM applications, and DevOps.
+Currently focused on Cloud DevOps Engineering, Kubernetes administration, Infrastructure as Code, CI/CD automation, and cloud-native application delivery.
 
-🌐 Portfolio: https://bhabotos.com/
+I enjoy building practical infrastructure projects, automating deployments, monitoring distributed applications, and solving complex infrastructure problems.
 
-💻 GitHub: https://github.com/Bhabotos
+## 🚀 Core Areas
 
-## 🚀 What I Build
+- **Containerization:** Docker, Docker Compose
+- **Orchestration:** Kubernetes, RKE2, Helm
+- **CI/CD & GitOps:** GitHub Actions, Argo CD, GHCR
+- **Cloud & IaC:** AWS, Terraform, Ansible
+- **Monitoring:** Prometheus, Grafana, Loki, Grafana Alloy
+- **Linux:** RHEL, Ubuntu, Bash
+- **Programming:** Python, JavaScript, Node.js
+- **Networking:** TCP/IP, DNS, IP/MPLS, BGP, OSPF, DWDM
 
-- **AI Agents & Workflow Automation:** AI-powered assistants, CRM integrations, lead management, and automated follow-ups.
-- **RAG & Knowledge Assistants:** Document ingestion, embeddings, vector search, and LLM-powered question answering.
-- **Network Automation:** Device monitoring, alarm processing, backup tracking, and network operations automation.
-- **DevOps & Integration:** Docker-based applications, REST APIs, webhooks, and CI/CD workflows.
+## 🏗️ Featured DevOps Projects
 
-## 🛠️ Technologies
+### 1. Kubernetes Platform – RKE2
+Self-hosted Kubernetes lab with Helm, GitHub Actions, GHCR, Argo CD, Prometheus and Grafana.
 
-**Languages:** Python, JavaScript, TypeScript
+Repository: https://github.com/Bhabotos/k8s-production-platform
 
-**AI & Automation:** LLMs, RAG, AI Agents, n8n, REST APIs, Webhooks, MCP
+### 2. ShopNest – DevOps CI/CD
+Three-tier application with automated CI/CD, Docker, GitHub Actions, GHCR and AWS deployment workflows.
 
-**Databases:** PostgreSQL, pgvector, SQLite
+Repository: https://github.com/Bhabotos/shopnest-devops-cicd
 
-**DevOps:** Docker, Linux, Git, GitHub Actions, CI/CD
+### 3. Night Watch – Monitoring Platform
+Application monitoring and centralized logging using Prometheus, Grafana, Loki and Grafana Alloy.
 
-**Networking:** IP/MPLS, BGP, OSPF, DWDM, Optical Networks
+Repository: https://github.com/Bhabotos/night-watch
 
-## ⭐ Featured Projects
+### 4. Ansible Infrastructure Automation
+Role-based Ansible automation for Ubuntu, Docker Engine and multi-container deployment.
 
-### Network Log Analyzer
-Tools for analyzing network logs and identifying useful operational information.
+Repository: https://github.com/Bhabotos/ansible-docker-automation
 
-### AI Voice Banking Agent
-An AI-focused voice agent project exploring conversational automation.
+### 5. AWS Infrastructure Automation
+Hands-on AWS infrastructure provisioning with Terraform, VPC, networking and ECR.
 
-### Telecom Work Report Dashboard
-A web-based dashboard for organizing and reporting telecom work activities.
+Repository: https://github.com/Bhabotos/aws-terraform-infrastructure-lab
 
-### AI Meeting Notes
-An AI application focused on meeting notes and productivity.
+## 🎓 Certifications
 
-### AI Course Inquiry Auto-Triage
-An automation project for processing course inquiries and routing leads.
+- Red Hat Certified Engineer (RHCE)
+- Red Hat Certified System Administrator (RHCSA)
+- Cisco Certified Network Associate (CCNA)
 
-### Bhabotos AI & Technology
-My personal technology portfolio featuring AI automation and engineering projects.
+## 📚 Current Learning Focus
 
-## 🎯 Current Focus
-
-- Building practical AI agents and automation workflows.
-- Developing reliable RAG and knowledge assistant systems.
-- Improving network operations through Python automation.
-- Learning and applying DevOps and cloud deployment practices.
+- Advanced Kubernetes administration
+- Helm and GitOps with Argo CD
+- AWS Cloud Infrastructure
+- Terraform and Ansible
+- CI/CD security and image signing
+- PostgreSQL administration and recovery
+- Backend development and Go fundamentals
 
 ## 🤝 Let's Connect
 
-I'm interested in AI Automation Engineering, AI Agent Development, Network Automation, and DevOps opportunities.
+- LinkedIn: https://www.linkedin.com/in/bhabotos-kumar-bd/
+- GitHub: https://github.com/Bhabotos
+- Portfolio: https://bhabotos.com/
+- Email: bhabotos.120604@gmail.com
 
-Portfolio: https://bhabotos.com/
-
-GitHub: https://github.com/Bhabotos
